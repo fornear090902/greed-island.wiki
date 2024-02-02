@@ -1,1 +1,1 @@
-Welcome to the greed-island wiki!
+- [ゲーム仕様](https://docs.google.com/document/d/1fot2pRmbtN5EXX0_HI64cHCy7k6MjXzRWGP0XXfRqkw/edit)
